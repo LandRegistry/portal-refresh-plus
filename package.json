@@ -8,7 +8,7 @@
   "dependencies": {
     "@govuk-prototype-kit/step-by-step": "2.2.4",
     "govuk-frontend": "6.6.0",
-    "govuk-prototype-kit": "14.0.4",
+    "govuk-prototype-kit": "14.0.5",
     "jquery": "3.8.0",
     "notifications-node-client": "5.2.3"
   }
