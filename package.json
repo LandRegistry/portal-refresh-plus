@@ -1,4 +1,7 @@
 {
+  "engines": {
+  "node": "24.x"
+},
   "scripts": {
     "dev": "govuk-prototype-kit dev",
     "serve": "govuk-prototype-kit serve",
