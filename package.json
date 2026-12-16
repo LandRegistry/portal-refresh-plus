@@ -1,7 +1,7 @@
 {
   "engines": {
-  "node": "24.x"
-},
+    "node": "24.x"
+  },
   "scripts": {
     "dev": "govuk-prototype-kit dev",
     "serve": "govuk-prototype-kit serve",
@@ -11,7 +11,7 @@
   "dependencies": {
     "@govuk-prototype-kit/step-by-step": "2.2.4",
     "govuk-frontend": "6.6.0",
-    "govuk-prototype-kit": "14.0.5",
+    "govuk-prototype-kit": "14.0.6",
     "jquery": "3.8.0",
     "notifications-node-client": "5.2.3"
   }
